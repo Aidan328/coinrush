@@ -1,3 +1,4 @@
+
 # Code Features
 
 ## Core Gameplay
@@ -114,14 +115,7 @@
 
 - Issues and pull requests are welcome!
 - Please follow code style and comment guidelines for clarity.
-# About Me
 
-Hi! I'm Aidan Lane, a developer passionate about interactive games and creative coding. This repository contains my WOWCube game project, Coin Rush.
-
-- **GitHub:** https://github.com/Aidan328
-- **Email:** aidanjlane2001@gmail.com
-
-Feel free to reach out or contribute!
 
 # Game Description: Coin Rush
 
