@@ -1,0 +1,35 @@
+{
+  "name": "coin_rush",
+  "version": "1.0.0",
+  "sdkVersion": "6.2",
+  "appIcon": {
+    "path": "assets/icon.png"
+  },
+  "sourceFile": "src/tilt_beta_1.cpp",
+  "scriptFile": "binary/tilt_beta_1.wasm",
+  "imageAssets": [
+    {
+      "path": "assets/images/coin.png",
+      "alias": "coin.png"
+    }
+  ],
+  "soundAssets": [],
+  "appFlags": 0,
+  "language": "cpp",
+  "interpreter": "wasm",
+  "projectOptions": {
+    "cpp": {
+      "defines": "DUMMY_DEFINE=1;DUMMY_DEFINE2=2",
+      "flags": "-std=c++11 -Oz -flto -fno-exceptions -mexec-model=reactor -z stack-size=10240",
+      "compilerSettings": ",--initial-memory=262144,--export=run,--export=on_init,--strip-all,--lto-O3",
+      "includeFolders": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  },
+  "adhocDescription": "No description"
+}
